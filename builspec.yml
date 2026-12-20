@@ -1,0 +1,20 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Installing dependencies"
+
+  build:
+    commands:
+      - echo "Building static website"
+      - echo "Build completed successfully"
+
+  post_build:
+    commands:
+      - echo "Deployment process completed"
+
+artifacts:
+  files:
+    - index.html
